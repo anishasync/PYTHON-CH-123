@@ -1,0 +1,3 @@
+# Use a RAPL and print the table 5 using it.
+# RAPL stands for "Read-After-Write-Loop". It is a programming technique used to read data from a source and then write it back to the same source in a loop. This technique is often used in performance testing and benchmarking to measure the speed of data access and manipulation.
+# we can use the terminal to print the table of 5 using a RAPL. Here is an example of how to do this in Python:
